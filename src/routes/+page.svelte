@@ -4,7 +4,7 @@
 	const quoteSolid = icons['square-quote'].sharp.solid;
 	const quoteLight = icons['square-quote'].sharp.regular;
 	const hanziSolid = icons['language'].sharp.solid;
-	const verbariumSolid = icons['graduation-cap'].sharp.solid;
+	const glyphicaSolid = icons['graduation-cap'].sharp.solid;
 
 	let visibleDots = $state(0);
 
@@ -67,19 +67,19 @@
 				</div>
 			</div>
 		</li>
-		<!-- Verbarium -->
+		<!-- Glyphica -->
 		<li>
 			<a
 				class="link group opacity-75 duration-300 hocus:opacity-90"
 				href="https://ebbmango.github.io/verbarium"
 			>
-				<svg class="h-18 w-18 shrink-0 fill-current" viewBox={verbariumSolid['view-box']}>
-					{#each verbariumSolid.paths as path}
+				<svg class="h-18 w-18 shrink-0 fill-current" viewBox={glyphicaSolid['view-box']}>
+					{#each glyphicaSolid.paths as path}
 						<path d={path} />
 					{/each}
 				</svg>
 				<div class="link-text duration-300 group-hocus:translate-x-1">
-					<span class="uppercase">Verbarium</span>
+					<span class="uppercase">Glyphica</span>
 					<span class="opacity-50">Work in Progress 🚧</span>
 				</div>
 			</a>
