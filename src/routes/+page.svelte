@@ -71,7 +71,7 @@
 		<li>
 			<a
 				class="link group opacity-75 duration-300 hocus:opacity-90"
-				href="https://ebbmango.github.io/verbarium"
+				href="https://glyphica.app"
 			>
 				<svg class="h-18 w-18 shrink-0 fill-current" viewBox={glyphicaSolid['view-box']}>
 					{#each glyphicaSolid.paths as path}
